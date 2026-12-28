@@ -30,12 +30,13 @@ jobs:
         run: |
           python scripts/fetch_contributions.py
           python scripts/render_stats_svg.py
+          python scripts/render_skyline_svg.py
 
       - name: Commit updated stats
         uses: stefanzweifel/git-auto-commit-action@v5
         with:
           commit_message: "chore: refresh profile stats [skip ci]"
-          file_pattern: "data/contributions.json stats.svg"
+          file_pattern: "data/contributions.json stats.svg skyline.svg skyline-static.svg"
 
       - name: Generate Snake SVG
         uses: Platane/snk/svg-only@v3

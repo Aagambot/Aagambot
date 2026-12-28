@@ -16,9 +16,17 @@
 <br>
 
 <!-- ======================================================== -->
-<!-- 2. CONTRIBUTIONS: LIVE ANIMATED CONTRIBUTION HEATMAP      -->
-<!-- Auto-refreshed daily via GitHub Actions                   -->
+<!-- 2. CONTRIBUTIONS: 3D SKYLINE + SNAKE                      -->
+<!-- Auto-refreshed every 12 hours via GitHub Actions          -->
 <!-- ======================================================== -->
+
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./skyline-static.svg">
+  <img src="./skyline.svg" width="860" alt="Aagam's GitHub contributions over the last year as a 3D skyline" />
+</picture>
+
+<br>
+<br>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Aagambot/Aagambot/output/github-contribution-grid-snake-dark.svg">
