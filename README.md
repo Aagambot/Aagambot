@@ -1,5 +1,9 @@
 <div align="center">
 
+<a href="https://aagammehta.vercel.app"><img src="https://img.shields.io/badge/Portfolio-aagammehta.vercel.app-00fff0?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0a0a0a" alt="Portfolio: aagammehta.vercel.app" /></a>
+
+<br>
+
 <!-- ======================================================== -->
 <!-- 1. WHOAMI: ASCII PORTRAIT (LEFT) + REAL-TIME STATS CARD   -->
 <!-- Self-contained SMIL/CSS animated SVGs (840x880 aligned)   -->
